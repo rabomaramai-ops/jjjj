@@ -1,0 +1,33 @@
+{
+  "name": "netlify-cms-affiliate-theme-nextjs",
+  "description": "Affiliate Theme migrated to Next.js (App Router)",
+  "version": "3.0.0",
+  "author": "Faheem Iqbal",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "cms:proxy": "npx decap-server"
+  },
+  "dependencies": {
+    "date-fns": "^3.3.0",
+    "decap-cms-app": "3.0.12",
+    "disqus-react": "^1.1.5",
+    "github-slugger": "^2.0.0",
+    "gray-matter": "^4.0.3",
+    "next": "14.1.0",
+    "next-mdx-remote": "^5.0.0",
+    "prop-types": "^15.8.1",
+    "react": "^18.2.0",
+    "react-animate-height": "^3.2.3",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.0.1",
+    "react-share": "^5.1.0",
+    "sass": "^1.69.0"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
